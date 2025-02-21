@@ -1,4 +1,4 @@
-Folgende Einstellungen werden beim ersten Erstellen des MQTT2 Client automatisch angelegt, können aber auch für bestehenden Devices benutzt werden:
+Folgende Einstellungen werden beim ersten Erstellen des MQTT2 Client für das MQTT2 Device automatisch angelegt, können aber auch für bestehenden Devices benutzt werden:
 
 ### jsonMap
 properties_acMode:acMode<br/>
