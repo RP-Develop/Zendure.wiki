@@ -31,6 +31,6 @@ log_params_37:Batterie_3_Temperatur<br/>
 log_params_38:Batterie_4_Temperatur<br/>
 
 ### readingList
-.*/A8yh63/7f72Xkh5/log:.* { json2nameValue($EVENT, '', $JSONMAP) }<br/>
+.*/xxxxxx/xxxxxx/log:.* { json2nameValue($EVENT, '', $JSONMAP) }<br/>
 
 
