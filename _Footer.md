@@ -1,1 +1,1 @@
-Wiki
+Sammlung an Informationen zu den Daten die per MQTT übertragen werden.
