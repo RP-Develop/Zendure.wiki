@@ -1,5 +1,6 @@
 ### Sammlung an Informationen 
 
-* Daten die per MQTT übertragen werden.
+* Daten, die per MQTT übertragen werden.
 * Bedeutung der Daten.
-* Konfigurationen in Fhem
+* Hilfestellung zu Konfigurationen in Fhem.
+
