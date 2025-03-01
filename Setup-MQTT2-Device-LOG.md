@@ -1,6 +1,6 @@
-Folgende Einstellungen können für das Erstellen eines MQTT2 Device, welches die LOG Daten anzeigt:
+Folgende Einstellungen können für das Erstellen eines MQTT2 Device, welches die LOG Daten anzeigt, benutzt werden.
 
-Bisher konnte ich die log_params_xx, wie folgt in der jsonMap zuordnen. Bei den anderen habe ich bisher keine eindeutige Bedeutung gefunden. Vielleicht hat einer von euch noch ein gutes Auge.
+Bisher konnte ich die log_params_xxx, wie folgt in der jsonMap zuordnen. Bei den anderen habe ich bisher keine eindeutige Bedeutung gefunden. Vielleicht hat einer von euch noch ein gutes Auge.
 
 ### jsonMap
 log_params_1:Batterie_Ladezustand<br/>
