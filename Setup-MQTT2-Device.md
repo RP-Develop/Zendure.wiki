@@ -59,10 +59,10 @@ minSoc:100,200,300,400,500 iot/xxxxxx/xxxxxx/properties/write {"properties":{"mi
 
 Hinweis: minSoc benötigt eine Angabe in 100'er (= 10%)
 
-Erläuterungen:
-Output: Setzt den Wert der Ausgangsleistung. In der App unter Netzein- & Ausgangseinstellungen.  
-Update: Aktualisiert alle Daten. 
-Bypass: 0,1,2 setzt die Bypasseinstellung. 0 = Auto. Wert in passMode zu lesen.
-autoRecover: 0,1 ist der Schalter, um den Bypass am nächsten Tag wieder auf Auto zu schalten. 
-Buzzer: 0,1 schaltet "Sounds" ein/aus
-minSoc: Akkueinstellung, lässt sich im Bereich von 10% (=100) bis 50% (=500) einstellen. 
+Erläuterungen:<br/>
+Output: Setzt den Wert der Ausgangsleistung. In der App unter Netzein- & Ausgangseinstellungen.<br/> 
+Update: Aktualisiert alle Daten.<br/>
+Bypass: 0,1,2 setzt die Bypasseinstellung. 0 = Auto. Wert in passMode zu lesen.<br/>
+autoRecover: 0,1 ist der Schalter, um den Bypass am nächsten Tag wieder auf Auto zu schalten.<br/> 
+Buzzer: 0,1 schaltet "Sounds" ein/aus.<br/>
+minSoc: Akkueinstellung, lässt sich im Bereich von 10% (=100) bis 50% (=500) einstellen.<br/> 
