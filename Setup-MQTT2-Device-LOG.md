@@ -38,65 +38,65 @@ log_params_49:packInputPower
 ### userReadings
 Folgende Werte konnte ich noch aus den log_params analysieren. Über userReadings erzeugt, da die Werte teilweise noch betreffs Komma formatiert und der Strom aus Leistung und Spannung berechnet wurde.
 
-Beispiel
-Batterie Temperatur 1 - 26°C | 2 - 24°C | Busspannung 48.4 V
-Output Power 290 W | Spannung 43.5 V | Strom 6.7 A
-Solar 1 Power 146 W | Spannung 30.9 V | Strom 4.7 A
-Solar 2 Power 0 W | Spannung 24.5 V | Strom 0.0 A
+Beispiel<br/>
+Batterie Temperatur 1 - 26°C | 2 - 24°C | Busspannung 48.4 V<br/>
+Output Power 290 W | Spannung 43.5 V | Strom 6.7 A<br/>
+Solar 1 Power 146 W | Spannung 30.9 V | Strom 4.7 A<br/>
+Solar 2 Power 0 W | Spannung 24.5 V | Strom 0.0 A<br/>
 
 userReadings
 
-outputHomePower:log_params_46.* {
-    my $power = ReadingsNum($name,"log_params_46",0);
-    return $power;
-},
-outputHomeVoltage:log_params_47.* {
-    my $voltage = ReadingsNum($name,"log_params_47",0) / 10; 
-    return sprintf("%.1f",$voltage);
-},
-outputHomeCurrent:(outputHomePower|outputHomeVoltage).* {
-    my $voltage = ReadingsNum($name,"outputHomeVoltage",0); 
-    my $power = ReadingsNum($name,"outputHomePower",0);
-    if(($voltage == 0)||($power == 0)){
-        return sprintf("%.1f",0);
-    } 
-    return sprintf("%.1f",($power / $voltage));
-},
-solarPower1:log_params_45.* {
-    my $power = ReadingsNum($name,"log_params_45",0);
-    return $power;
-},
-solarVoltage1:log_params_71.* {
-    my $voltage = ReadingsNum($name,"log_params_71",0) / 10; 
-    return sprintf("%.1f",$voltage);
-},
-solarCurrent1:(solarPower1|solarVoltage1).* {
-    my $voltage = ReadingsNum($name,"solarVoltage1",0); 
-    my $power = ReadingsNum($name,"solarPower1",0);
-    if(($voltage == 0)||($power == 0)){
-        return sprintf("%.1f",0);
-    } 
-    return sprintf("%.1f",($power / $voltage));
-},
-solarPower2:log_params_44.* {
-    my $power = ReadingsNum($name,"log_params_44",0);
-    return $power;
-},
-solarVoltage2:log_params_70.* {
-    my $voltage = ReadingsNum($name,"log_params_70",0) / 10; 
-    return sprintf("%.1f",$voltage);
-},
-solarCurrent2:(solarPower2|solarVoltage2).* {
-    my $voltage = ReadingsNum($name,"solarVoltage2",0); 
-    my $power = ReadingsNum($name,"solarPower2",0);
-    if(($voltage == 0)||($power == 0)){
-        return sprintf("%.1f",0);
-    } 
-    return sprintf("%.1f",($power / $voltage));
-},
-Batterie_Busspannung:log_params_43.* {
-    my $voltage = ReadingsNum($name,"log_params_43",0) / 10;
-    return sprintf("%.1f",$voltage);
-}
+outputHomePower:log_params_46.* {<br/>
+    my $power = ReadingsNum($name,"log_params_46",0);<br/>
+    return $power;<br/>
+},<br/>
+outputHomeVoltage:log_params_47.* {<br/>
+    my $voltage = ReadingsNum($name,"log_params_47",0) / 10;<br/> 
+    return sprintf("%.1f",$voltage);<br/>
+},<br/>
+outputHomeCurrent:(outputHomePower|outputHomeVoltage).* {<br/>
+    my $voltage = ReadingsNum($name,"outputHomeVoltage",0);<br/> 
+    my $power = ReadingsNum($name,"outputHomePower",0);<br/>
+    if(($voltage == 0)||($power == 0)){<br/>
+        return sprintf("%.1f",0);<br/>
+    }<br/> 
+    return sprintf("%.1f",($power / $voltage));<br/>
+},<br/>
+solarPower1:log_params_45.* {<br/>
+    my $power = ReadingsNum($name,"log_params_45",0);<br/>
+    return $power;<br/>
+},<br/>
+solarVoltage1:log_params_71.* {<br/>
+    my $voltage = ReadingsNum($name,"log_params_71",0) / 10;<br/> 
+    return sprintf("%.1f",$voltage);<br/>
+},<br/>
+solarCurrent1:(solarPower1|solarVoltage1).* {<br/>
+    my $voltage = ReadingsNum($name,"solarVoltage1",0);<br/> 
+    my $power = ReadingsNum($name,"solarPower1",0);<br/>
+    if(($voltage == 0)||($power == 0)){<br/>
+        return sprintf("%.1f",0);<br/>
+    }<br/> 
+    return sprintf("%.1f",($power / $voltage));<br/>
+},<br/>
+solarPower2:log_params_44.* {<br/>
+    my $power = ReadingsNum($name,"log_params_44",0);<br/>
+    return $power;<br/>
+},<br/>
+solarVoltage2:log_params_70.* {<br/>
+    my $voltage = ReadingsNum($name,"log_params_70",0) / 10;<br/> 
+    return sprintf("%.1f",$voltage);<br/>
+},<br/>
+solarCurrent2:(solarPower2|solarVoltage2).* {<br/>
+    my $voltage = ReadingsNum($name,"solarVoltage2",0);<br/> 
+    my $power = ReadingsNum($name,"solarPower2",0);<br/>
+    if(($voltage == 0)||($power == 0)){<br/>
+        return sprintf("%.1f",0);<br/>
+    }<br/> 
+    return sprintf("%.1f",($power / $voltage));<br/>
+},<br/>
+Batterie_Busspannung:log_params_43.* {<br/>
+    my $voltage = ReadingsNum($name,"log_params_43",0) / 10;<br/>
+    return sprintf("%.1f",$voltage);<br/>
+}<br/>
 
 
