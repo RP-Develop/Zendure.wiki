@@ -29,8 +29,8 @@ log_params_35:Batterie_1_Temperatur<br/>
 log_params_36:Batterie_2_Temperatur<br/>
 log_params_37:Batterie_3_Temperatur<br/>
 log_params_38:Batterie_4_Temperatur<br/>
-log_params_48:outputPackPower
-log_params_49:packInputPower
+log_params_48:outputPackPower<br/>
+log_params_49:packInputPower<br/>
 
 ### readingList
 .*/xxxxxx/xxxxxx/log:.* { json2nameValue($EVENT, '', $JSONMAP) }<br/>
